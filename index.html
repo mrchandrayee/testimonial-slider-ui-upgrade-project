@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonial Slider UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <h1>TESTIMONIAL SLIDER UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="demo basic-demo">
+      <h2>BASIC TESTIMONIAL SLIDER</h2>
+      <article class="basic-card">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="quote" id="basic-quote">“The team made the whole process effortless. The results speak for themselves.”</p>
+        <div class="author">
+          <img src="https://i.pravatar.cc/96?img=47" alt="Sarah Mitchell">
+          <div><strong id="basic-name">Sarah Mitchell</strong><span id="basic-role">Brand Director</span></div>
+        </div>
+      </article>
+      <div class="basic-controls">
+        <button class="circle-btn" id="basic-prev" type="button" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+        <div class="dots" id="basic-dots" aria-label="Choose testimonial"></div>
+        <button class="circle-btn" id="basic-next" type="button" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </section>
+
+    <div class="follow">FOLLOW FOR MORE UI INSPIRATION</div>
+
+    <section class="demo premium-demo">
+      <h2>PREMIUM TESTIMONIAL SLIDER</h2>
+      <div class="premium-stage" id="premium-stage" aria-live="polite">
+        <article class="premium-card side-card left-card" aria-hidden="true"></article>
+        <article class="premium-card side-card right-card" aria-hidden="true"></article>
+        <article class="premium-card active-card" id="active-card">
+          <div class="premium-card-inner">
+            <div class="premium-top"><span id="premium-kicker">CLIENT STORY / 01</span><span class="stars">★★★★★</span></div>
+            <p class="premium-quote" id="premium-quote">“An exceptional experience and a result that exceeded every expectation.”</p>
+            <div class="author premium-author">
+              <img id="premium-avatar" src="https://i.pravatar.cc/96?img=47" alt="Sarah Mitchell">
+              <div><strong id="premium-name">Sarah Mitchell</strong><span id="premium-role">Brand Director</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="premium-footer">
+        <div class="counter"><strong id="premium-current">01</strong><span>/ 03</span></div>
+        <div class="premium-controls">
+          <button class="circle-btn" id="premium-prev" type="button" aria-label="Previous story"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="circle-btn" id="premium-next" type="button" aria-label="Next story"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
